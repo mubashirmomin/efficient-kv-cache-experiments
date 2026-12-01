@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Model downloads and cache
+.cache/
+huggingface_cache/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

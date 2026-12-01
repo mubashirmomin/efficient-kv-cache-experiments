@@ -1,0 +1,8 @@
+Experiment,Retained tokens,Memory (MiB),Reduction (%),Category
+Full cache - 128,128,9.0,0.0,Baseline
+Prefix - 32,32,2.25,75.0,Retention
+Recent - 32,32,2.25,75.0,Retention
+Early 16 + Recent 16,32,2.25,75.0,Retention
+Uniform - 128/layer,1536,9.0,0.0,Allocation
+Layer-wise simulated,1536,9.0,0.0,Allocation
+Adaptive heuristic,1536,9.0,0.0,Allocation
